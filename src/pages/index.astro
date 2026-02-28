@@ -1,0 +1,297 @@
+---
+import "../styles/global.css";
+import { Image } from "astro:assets";
+import logo from "../assets/logo.svg";
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Astro</title>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+	</head>
+	<body class="bg-linear-to-b from-slate-900 to-slate-950 min-h-screen overflow-x-hidden">
+		<nav class="bg-transparent mt-5">
+			<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+				<div class="flex justify-between items-center h-16">
+					<div class="flex items-center">
+						<a href="/" class="flex items-center space-x-2">
+							<Image src={logo} alt="JuanGuide Logo" class="w-8 h-8"/>
+							<span class="text-xl font-bold text-white">JuanGuide</span>
+						</a>
+					</div>
+
+					<div class="hidden md:flex space-x-8 items-center">
+						<a href="#" class="text-gray-300 hover:text-white px-1 rounded-md text-md font-medium">Sign In</a>
+						<a href="#" class="text-white bg-blue-600 hover:bg-blue-700 px-8 py-1 rounded-2xl text-md font-medium">Sign Up</a>
+					</div>
+
+					<div class="md:hidden flex items-center">
+						<button id="mobile-menu-button" class="text-gray-300 hover:text-white focus:outline-none">
+							<i class="fa-solid fa-bars text-2xl"></i>
+						</button>
+					</div>
+				</div>
+			</div>
+
+		<main class="w-full grow flex flex-col items-center">
+			
+			<!-- Hero Section -->
+			<section class="w-full mt-6 md:mt-12">
+				<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col items-start text-left md:items-center md:text-center">
+					<h1 class="text-3xl md:text-6xl font-bold bg-linear-to-b from-rose-300 to-rose-600 bg-clip-text text-transparent mb-6">
+						Filipino Bureaucratic Guide
+					</h1>
+					<p class="text-lg md:text-xl text-gray-300 mb-8">
+						JuanGuide is a unified web app that helps Filipinos navigate
+						government bureaucracy with confidence.
+					</p>
+				</div>
+			</section>
+
+			<!-- Divider -->
+			<div class="relative w-full mt-5 flex justify-center items-center">
+				<div class="absolute w-full border-t border-slate-700 top-1/2 transform -translate-y-1/2 z-0"></div>
+				<span class="relative bg-slate-900 px-4 text-sm font-semibold text-white border border-slate-700 rounded-full py-1 z-10">
+					Primary Valid IDs
+				</span>
+			</div>
+			
+			<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 w-full">
+				<!-- Row 1 -->
+				<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-700 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						National ID
+					</button>
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-800 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						Passport
+					</button>
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-800 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						Driver's License
+					</button>
+				</div>
+
+				<!-- Row 2 -->
+				<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 mt-4">
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-800 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						UMID
+					</button>
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-800 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						PRC ID
+					</button>
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-800 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						TIN ID (BIR)
+					</button>
+				</div>
+
+				<!-- Row 3 -->
+				<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 mt-4">
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-800 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						PhilHealth ID
+					</button>
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-800 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						Postal ID
+					</button>
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-800 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						mySSS ID
+					</button>
+				</div>
+
+				<!-- Row 4 -->
+				<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 mt-4">
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-800 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						PWD ID
+					</button>
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-800 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						Senior Citizen's ID
+					</button>
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-800 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						Barangay ID
+					</button>
+				</div>
+			</div>
+
+
+			<!-- Divider -->
+			<div class="relative w-full flex justify-center items-center">
+				<div class="absolute w-full border-t border-slate-700 top-1/2 transform -translate-y-1/2 z-0"></div>
+				<span class="relative bg-slate-900 px-4 text-sm font-semibold text-white border border-slate-700 rounded-full py-1 z-10">
+					Civil Registry Documents
+				</span>
+			</div>
+
+
+			<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 w-full">
+				<!-- Row 1 -->
+				<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-700 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						NBI Clearance
+					</button>
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-800 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						Police Clearance
+					</button>
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-800 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						Barangay Clearance
+					</button>
+				</div>
+
+				<!-- Row 2 -->
+				<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 mt-4">
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-800 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						Marraige Certificate
+					</button>
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-800 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						Voter's Certificate
+					</button>
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-800 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						PSA Birth Certificate
+					</button>
+				</div>
+
+				<!-- Row 3 -->
+				<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 mt-4">
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-800 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						CENOMAR
+					</button>
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-800 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						CEDULA
+					</button>
+				</div>
+			</div>
+
+			<!-- Divider -->
+			<div class="relative w-full flex justify-center items-center">
+				<div class="absolute w-full border-t border-slate-700 top-1/2 transform -translate-y-1/2 z-0"></div>
+				<span class="relative bg-slate-900 px-4 text-sm font-semibold text-white border border-slate-700 rounded-full py-1 z-10">
+					Overseas Filipino Workers
+				</span>
+			</div>
+
+
+			<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 w-full">
+				<!-- Row 1 -->
+				<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-700 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						OWWA e-Card
+					</button>
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-800 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						Seaman’s Book
+					</button>
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-800 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						Visa
+					</button>
+				</div>
+
+				<!-- Row 2 -->
+				<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 mt-4">
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-800 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						Philippine Passport
+					</button>
+					<button class="bg-transparent border-2 border-slate-700 text-white py-3 px-4 rounded-lg hover:bg-slate-800 transition relative">
+						<i class="fa-regular fa-flag text-xs opacity-50 absolute top-2 right-2"></i>
+						OFW Pass
+					</button>
+				</div>
+			</div>
+
+			<section class="w-full bg-gray-50 py-10">
+				<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+					<div class="p-6 text-left">
+						<h2 class="text-2xl sm:text-3xl md:text-5xl font-bold text-black mb-4">Join our Mission</h2>
+						<p class="text-sm sm:text-base md:text-xl text-gray-600 mb-6">Help us improve 
+							<a class="font-semibold underline hover:text-black transition" href="https://github.com">
+								JuanGuide by contributing to our GitHub repository</a>
+								and Share your ideas, report issues, also collaborate with 
+								developers to make bureaucracy easier for every Filipino.</p>
+						<div class="flex flex-col gap-3 sm:gap-4">
+							<a href="https://github.com" target="_blank" class="inline-block group bg-transparent border-2 border-black text-black px-4 py-2 sm:px-6 sm:py-3 rounded-lg hover:bg-black hover:text-white transition">
+								<i class="fa-solid fa-star mr-2"></i><span class="font-semibold text-xs sm:text-sm md:text-base">Visit Our GitHub</span>
+								<p class="text-xs text-gray-600 group-hover:text-white">Give us a star!</p>
+							</a>
+							<a href="https://discord.gg" target="_blank" class="inline-block group bg-transparent border-2 border-black text-black px-4 py-2 sm:px-6 sm:py-3 rounded-lg hover:bg-black hover:text-white transition">
+								<i class="fa-brands fa-discord mr-2"></i><span class="font-semibold text-xs sm:text-sm md:text-base">Join Our Discord</span>
+								<p class="text-xs text-gray-600 group-hover:text-white">Connect with other Devs!</p>
+							</a>
+						</div>
+						
+					</div>
+				</div>
+			</section>
+
+			<section class="w-full bg-linear-to-r from-yellow-300 to-amber-400 py-10">
+				<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-left">
+					<h2 class="text-2xl sm:text-3xl md:text-5xl font-bold text-black mb-4">Recent Updates</h2>
+					<p class="text-sm sm:text-base md:text-xl text-black mb-6">Stay informed about the latest developments in JuanGuide. Check out our recent updates, new features, and improvements to see how we're continuously enhancing the user experience.</p>						
+					
+				</div>
+			</section>
+				
+		</main>
+
+
+		<footer class="bg-slate-950 border-t border-slate-800 py-8 sm:py-12">
+			<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+
+				<!-- Links -->
+				<nav class="flex flex-wrap gap-3 sm:gap-6 mb-8 text-gray-400 font-medium justify-start sm:justify-center text-xs sm:text-base">
+					<a href="#" class="hover:text-white transition">Guides</a>
+					<span class="hidden sm:inline">|</span>
+					<a href="#" class="hover:text-white transition">FAQs</a>
+					<span class="hidden sm:inline">|</span>
+					<a href="#" class="hover:text-white transition">Resources</a>
+					<span class="hidden sm:inline">|</span>
+					<a href="#" class="hover:text-white transition">Privacy Policy</a>
+					<span class="hidden sm:inline">|</span>
+					<a href="#" class="hover:text-white transition">Terms of Service</a>
+				</nav>
+
+				<!-- Brand Section -->
+				<div class="flex flex-col sm:flex-row items-start sm:items-center justify-start sm:justify-center gap-2 sm:gap-3 mb-8">
+					<div class="flex items-center gap-2 sm:gap-3">
+						<Image src={logo} alt="JuanGuide Logo" class="w-6 sm:w-8 h-6 sm:h-8"/>
+						<span class="text-lg sm:text-xl font-bold text-white">JuanGuide</span>
+						<span class="text-xs sm:text-sm text-gray-400">by <a href="https://github.com" target="_blank" class="bg-blue-600 text-white px-2 py-1 rounded-md hover:bg-blue-700 transition">@kenthzy</a></span>
+					</div>
+				</div>
+
+				<!-- Description -->
+				<p class="text-sm sm:text-base lg:text-md text-white mb-8 mx-auto text-left sm:text-center">
+					This project was developed to fight bureaucracy in the Philippines. We break complex requirements into simple, step-by-step guides so you know exactly what to secure, where to go, and what to do next.
+				</p>
+
+				<!-- Copyright -->
+				<div class="text-left sm:text-center">
+					<p class="text-sm sm:text-base lg:text-md  text-gray-400">Copyright &copy; 2026 JuanGuide. All rights reserved.</p>
+				</div>
+
+			</div>
+		</footer>
+	</body>
+</html>
